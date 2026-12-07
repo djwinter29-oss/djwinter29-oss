@@ -1,19 +1,11 @@
 # Ji Dong
 
-Principal Software Architect based in Cambridge.
+I’m a Principal Software Architect based in Cambridge. I design safety-critical software for medical devices. Outside work, I build open-source firmware and tools for board bring-up, debugging, and signed firmware updates.
 
-I build safety-critical software professionally and open-source embedded tools as a hobby.
+## Open-source projects
 
-Professional:
-- Medical devices
-- IEC 62304
-- Azure IoT
-- Embedded systems
-- DevOps & compliance automation
-
-Personal projects:
-- PicoUart
-- PicoForge
-- MergeMate
-- PicoTrace
-- PicoSPIBridge
+- **[PicoUart](https://github.com/djwinter29-oss/PicoUart)** — Turn a Raspberry Pi Pico or Pico 2 into a six-port USB-to-UART bridge for board bring-up and debugging.
+- **[PicoPWM](https://github.com/djwinter29-oss/PicoPWM)** — Control multiple PWM channels on Pico boards over USB HID, USB CDC, or I²C.
+- **[PicoForge](https://github.com/djwinter29-oss/PicoForge)** — Build modular firmware for RP2040 and RP2350 with the Pico SDK and FreeRTOS.
+- **[ZephyrForge](https://github.com/djwinter29-oss/ZephyrForge)** — Build Zephyr applications on ESP32-S3 with USB and Bluetooth LE management, live telemetry, and persistent settings.
+- **[SUF2](https://github.com/djwinter29-oss/suf2)** — Install signed firmware by copying a file to the `SUF2BOOT` USB drive. The bootloader verifies the firmware before running it.
